@@ -1,0 +1,32 @@
+# CMake and Visual Studio
+/build*/
+/cmake-build-*/
+/out/
+/.vs/
+/CMakeFiles/
+/CMakeCache.txt
+/cmake_install.cmake
+/CTestTestfile.cmake
+/Testing/
+/CMakeUserPresets.json
+*.sln
+*.slnx
+*.vcxproj
+*.vcxproj.filters
+*.user
+*.suo
+*.obj
+*.pdb
+*.ilk
+*.lib
+*.exe
+
+# Local recordings, captures and packaging
+/.work/
+*.mp4
+*.zip
+/preview.png
+/timing.txt
+/imgui.ini
+Thumbs.db
+Desktop.ini

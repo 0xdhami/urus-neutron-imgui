@@ -1,0 +1,7 @@
+#include <winres.h>
+101 RCDATA "scene.png"
+102 RCDATA "Figtree.ttf"
+103 RCDATA "OFL.txt"
+104 RCDATA "LICENSE.txt"
+105 RCDATA "MenuIcons.ttf"
+106 RCDATA "Remix-LICENSE.txt"
