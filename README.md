@@ -2,6 +2,8 @@
 
 NEUTRON is a standalone Windows UI demo built with C++17, Dear ImGui and Direct3D 11. It features a curved navigation rail, expandable glass panels, animated stripes, keyboard search and customizable colors.
 
+![NEUTRON ImGui menu showing the curved navigation rail and purple controls on glass panels](docs/neutron-menu.png)
+
 The controls update local demo state. Settings and favorites last until you close the app. The project includes Dear ImGui, the fonts, interface icons and the background image. The compiled executable runs offline on its own.
 
 ## Build and run
